@@ -1,0 +1,6 @@
+__pycache__/
+.env*
+*.json
+!sample.json
+*.html
+!sample.html
